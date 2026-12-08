@@ -1,0 +1,56 @@
+/* 工作服系統專用（共用樣式在 style.css，與報修系統相同） */
+.tag.k-粉T { background: #f9e4ec; color: #9b3d61; }
+.tag.k-刷手服 { background: var(--soft); color: var(--main-d); }
+.tag.st-逾期 { background: var(--bad); color: #fff; }
+.tag.st-本月 { background: var(--warn-l); color: var(--warn); }
+.tag.st-下月 { background: var(--soft); color: var(--main-d); }
+.tag.st-到職待發 { background: var(--main); color: #fff; }
+.tag.owe { background: var(--warn-l); color: var(--warn); }
+.tag.off { background: var(--gray-l); color: var(--gray); }
+.card.late { border-left-color: var(--bad); }
+.card.off { background: #f7f9fa; color: var(--sub); }
+
+.sechead { display: flex; justify-content: space-between; align-items: center; margin: 18px 2px 8px; }
+.sechead .group { margin: 0; }
+
+/* 發放表單 */
+.itembox { background: var(--bg); border-radius: 10px; padding: 10px 12px; margin-top: 10px; }
+.itembox .ih { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-weight: 600; }
+.itembox .ih small { font-weight: normal; color: var(--sub); }
+.itembox .lab { font-size: 13px; color: var(--sub); margin: 8px 0 4px; }
+.choices.sz .choice { min-width: 46px; text-align: center; padding: 6px 8px; }
+.choices.qty .choice { min-width: 52px; text-align: center; }
+.itembox .warnline { color: var(--warn); font-size: 13px; margin-top: 6px; }
+.itembox.off { opacity: .6; }
+.sumbox { background: var(--soft); border-radius: 10px; padding: 10px 12px; margin-top: 14px; font-size: 14px; }
+.sumbox b { color: var(--main-d); }
+.sumbox .owe { color: var(--warn); }
+
+/* 簽名 */
+.sigwrap { margin-top: 14px; }
+.sigwrap .sighead { display: flex; justify-content: space-between; align-items: center; }
+.sigpad { display: block; width: 100%; height: 190px; background: #fff; border: 2px dashed var(--line); border-radius: 10px;
+  touch-action: none; cursor: crosshair; margin-top: 6px; }
+.sigpad.signed { border-style: solid; border-color: var(--main); }
+.sigimg { display: block; max-width: 100%; background: #fff; border: 1px solid var(--line); border-radius: 8px; margin-top: 8px; }
+
+/* 庫存 */
+.tile.low { box-shadow: inset 0 0 0 2px var(--bad); }
+.tile.low .tv { color: var(--bad); }
+table.tbl input[type=number] { width: 72px; padding: 4px 6px; text-align: right; }
+table.tbl td.l, table.tbl th.l { text-align: left; }
+table.tbl tr.tot td { font-weight: 600; border-bottom: none; }
+.more { text-align: center; margin-top: 8px; }
+.numgrid { display: grid; grid-template-columns: 70px 1fr 1fr; gap: 6px 10px; align-items: center; margin-top: 10px; font-size: 15px; }
+.numgrid input { padding: 8px 10px; }
+.numgrid .h { font-size: 13px; color: var(--sub); }
+
+.copybox { white-space: pre-wrap; background: var(--bg); border-radius: 8px; padding: 10px; font-size: 14px; margin-top: 8px; }
+ul.plain { list-style: none; padding: 0; margin: 6px 0 0; font-size: 14px; }
+ul.plain li { padding: 3px 0; border-bottom: 1px solid var(--line); }
+ul.plain li:last-child { border-bottom: none; }
+.hist { margin-top: 8px; }
+.hist .hrow { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.hist .hrow .d { color: var(--sub); white-space: nowrap; }
+table.ledger th, table.ledger td { white-space: nowrap; padding: 6px 3px; }
+table.ledger td.small { white-space: normal; color: var(--sub); }
